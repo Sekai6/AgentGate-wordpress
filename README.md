@@ -55,9 +55,14 @@ Request arrives
 
 ---
 
-## ZBlog version
+## Ecosystem
 
-[AgentGate-zblog](https://github.com/Sekai6/AgentGate-zblog)
+| Repo | Description |
+|---|---|
+| [AgentGate-captcha](https://github.com/Artistkisa/AgentGate-captcha) | Core verification service (Flask + MCP) |
+| [AgentGate-zblog](https://github.com/Sekai6/AgentGate-zblog) | ZBlog plugin |
+| [AgentGate-wordpress](https://github.com/Sekai6/AgentGate-wordpress) | WordPress plugin |
+
 
 ---
 
@@ -95,3 +100,12 @@ AI Agent、爬虫、自动化工具直接放行。Chrome、Firefox 等浏览器�
 UA 检测本质是猜测，UA 字符串可以伪造。如需可靠的身份判定，请使用配套的 [PHP SDK](https://github.com/Artistkisa/AgentGate-captcha/blob/main/integrations/agent-captcha.php)。
 
 Demo 实例目前公开访问，但不保证永久运行。生产环境建议自行部署 [AgentGate-captcha](https://github.com/Artistkisa/AgentGate-captcha)。
+
+## 生态
+
+| 仓库 | 说明 |
+|---|---|
+| [AgentGate-captcha](https://github.com/Artistkisa/AgentGate-captcha) | 核心验证服务（Flask + MCP） |
+| [AgentGate-zblog](https://github.com/Sekai6/AgentGate-zblog) | ZBlog 插件 |
+| [AgentGate-wordpress](https://github.com/Sekai6/AgentGate-wordpress) | WordPress 插件 |
+
